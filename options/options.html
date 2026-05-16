@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title id="textTitle">...</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="options-container">
+    <header class="header">
+      <div class="logo">🔓</div>
+      <h1 id="textHeader">...</h1>
+    </header>
+    
+    <main class="main-content">
+      <!-- 白名单设置 -->
+      <section class="section">
+        <div class="section-header">
+          <h2 id="textWhitelist">...</h2>
+          <p class="section-desc" id="textWhitelistDesc">...</p>
+        </div>
+        
+        <div class="list-container">
+          <div class="input-group">
+            <input type="text" id="whitelistInput" placeholder="..." />
+            <button id="addWhitelistBtn" class="add-btn">...</button>
+          </div>
+          
+          <ul id="whitelistList" class="list">
+            <li class="empty-hint" id="textWhitelistEmpty">...</li>
+          </ul>
+        </div>
+      </section>
+      
+      <!-- 黑名单设置 -->
+      <section class="section">
+        <div class="section-header">
+          <h2 id="textBlacklist">...</h2>
+          <p class="section-desc" id="textBlacklistDesc">...</p>
+        </div>
+        
+        <div class="list-container">
+          <div class="input-group">
+            <input type="text" id="blacklistInput" placeholder="..." />
+            <button id="addBlacklistBtn" class="add-btn">...</button>
+          </div>
+          
+          <ul id="blacklistList" class="list">
+            <li class="empty-hint" id="textBlacklistEmpty">...</li>
+          </ul>
+        </div>
+      </section>
+      
+      <!-- 全局设置 -->
+      <section class="section">
+        <div class="section-header">
+          <h2 id="textGlobal">...</h2>
+        </div>
+        
+        <div class="setting-item">
+          <label class="setting-label">
+            <input type="checkbox" id="defaultEnabled" />
+            <span id="textDefaultEnabled">...</span>
+          </label>
+        </div>
+      </section>
+    </main>
+    
+    <footer class="footer">
+      <button id="saveBtn" class="save-btn">...</button>
+      <div class="status-message" id="statusMessage"></div>
+    </footer>
+  </div>
+  
+  <script src="options.js"></script>
+</body>
+</html>

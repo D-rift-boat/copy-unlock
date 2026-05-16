@@ -1,0 +1,65 @@
+{
+  "appName": {
+    "message": "解锁复制"
+  },
+  "appDesc": {
+    "message": "一键解除网页内容访问限制，恢复复制、右键菜单、开发者工具等功能"
+  },
+  "statusEnabled": {
+    "message": "已启用"
+  },
+  "statusDisabled": {
+    "message": "已禁用"
+  },
+  "btnDisable": {
+    "message": "禁用插件"
+  },
+  "btnEnable": {
+    "message": "启用插件"
+  },
+  "btnRefresh": {
+    "message": "刷新页面"
+  },
+  "btnOptions": {
+    "message": "选项设置"
+  },
+  "toggleStatus": {
+    "message": "切换解锁状态"
+  },
+  "optTitle": {
+    "message": "解锁复制 - 选项设置"
+  },
+  "optWhitelist": {
+    "message": "白名单"
+  },
+  "optWhitelistDesc": {
+    "message": "添加到白名单的网站将自动启用插件"
+  },
+  "optBlacklist": {
+    "message": "黑名单"
+  },
+  "optBlacklistDesc": {
+    "message": "添加到黑名单的网站将自动禁用插件"
+  },
+  "optGlobal": {
+    "message": "全局设置"
+  },
+  "optDefaultEnabled": {
+    "message": "默认启用插件"
+  },
+  "optSave": {
+    "message": "保存设置"
+  },
+  "optPlaceholder": {
+    "message": "输入网站域名，如: example.com"
+  },
+  "optAdd": {
+    "message": "添加"
+  },
+  "optEmpty": {
+    "message": "暂无网站"
+  },
+  "optSaved": {
+    "message": "设置已保存"
+  }
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>解锁复制</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <div class="header">
+      <div class="icon">🔓</div>
+      <h1>解锁复制</h1>
+    </div>
+    
+    <div class="status-section">
+      <div class="status-label" id="labelCurrentStatus">...</div>
+      <div class="status-value" id="statusValue">...</div>
+    </div>
+    
+    <div class="toggle-section">
+      <button id="toggleBtn" class="toggle-btn">
+        <span id="toggleIcon">⚡</span>
+        <span id="toggleText">...</span>
+      </button>
+    </div>
+    
+    <div class="actions-section">
+      <button id="refreshBtn" class="action-btn">
+        <span>🔄</span>
+        <span id="textRefresh">...</span>
+      </button>
+      <button id="optionsBtn" class="action-btn">
+        <span>⚙️</span>
+        <span id="textOptions">...</span>
+      </button>
+    </div>
+    
+    <div class="shortcut-hint">
+      <span id="textShortcut">...</span>
+    </div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>

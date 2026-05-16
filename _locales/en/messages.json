@@ -1,0 +1,65 @@
+{
+  "appName": {
+    "message": "Unlock Copy"
+  },
+  "appDesc": {
+    "message": "Unlock copy, cut, selection, and DevTools restrictions on websites."
+  },
+  "statusEnabled": {
+    "message": "Enabled"
+  },
+  "statusDisabled": {
+    "message": "Disabled"
+  },
+  "btnDisable": {
+    "message": "Disable"
+  },
+  "btnEnable": {
+    "message": "Enable"
+  },
+  "btnRefresh": {
+    "message": "Refresh Page"
+  },
+  "btnOptions": {
+    "message": "Settings"
+  },
+  "toggleStatus": {
+    "message": "Toggle Status"
+  },
+  "optTitle": {
+    "message": "Unlock Copy - Settings"
+  },
+  "optWhitelist": {
+    "message": "Whitelist"
+  },
+  "optWhitelistDesc": {
+    "message": "Websites in whitelist will automatically enable the plugin."
+  },
+  "optBlacklist": {
+    "message": "Blacklist"
+  },
+  "optBlacklistDesc": {
+    "message": "Websites in blacklist will automatically disable the plugin."
+  },
+  "optGlobal": {
+    "message": "Global Settings"
+  },
+  "optDefaultEnabled": {
+    "message": "Enable plugin by default"
+  },
+  "optSave": {
+    "message": "Save Settings"
+  },
+  "optPlaceholder": {
+    "message": "Enter domain, e.g., example.com"
+  },
+  "optAdd": {
+    "message": "Add"
+  },
+  "optEmpty": {
+    "message": "No websites yet"
+  },
+  "optSaved": {
+    "message": "Settings saved"
+  }
+}

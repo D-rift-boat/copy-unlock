@@ -1,0 +1,14 @@
+# IDE files
+.trae/
+.vscode/
+
+# Test files
+simple-test.html
+test-page.html
+test-verify.js
+des.txt
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
