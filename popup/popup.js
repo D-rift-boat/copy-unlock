@@ -47,6 +47,7 @@ function updateUI(enabled) {
   }
 
   // 静态文本翻译
+  document.getElementById('textAppTitle').textContent = i18n('appName');
   document.getElementById('labelCurrentStatus').textContent = i18n('toggleStatus');
   document.getElementById('textRefresh').textContent = i18n('btnRefresh');
   document.getElementById('textOptions').textContent = i18n('btnOptions');
@@ -91,6 +92,7 @@ function handleOptions() {
  * 初始化弹出窗口
  */
 async function initPopup() {
+  console.log('[Unlock Copy] Locale:', chrome.i18n.getUILanguage());
   // 获取当前状态并更新UI
   const enabled = await getCurrentStatus();
   updateUI(enabled);
